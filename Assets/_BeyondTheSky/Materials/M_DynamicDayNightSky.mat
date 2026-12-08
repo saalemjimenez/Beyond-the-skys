@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_DynamicDayNightSky
+  m_Shader: {fileID: 4800000, guid: c894b5c3f9e2a9247b8c60fe35a76cef, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CloudAltitude: 1.15
+    - _CloudCoverage: 0.52
+    - _CloudPixelSteps: 240
+    - _CloudScale: 1.25
+    - _CloudSoftness: 0.1
+    - _CloudSpeed: 0.35
+    - _MoonSize: 0.038
+    - _StarIntensity: 0
+    - _SunSize: 0.048
+    - _SunsetGlowStrength: 0.19667639
+    m_Colors:
+    - _CloudLitColor: {r: 1, g: 0.9905539, b: 0.96110785, a: 1}
+    - _CloudMidColor: {r: 0.8805539, g: 0.9205539, b: 0.96055394, a: 1}
+    - _CloudShadowColor: {r: 0.59889215, g: 0.6888921, b: 0.7994461, a: 1}
+    - _CloudWindOffset: {r: 0.07433598, g: 0.034663446, b: 0.031040998, a: 0.031099038}
+    - _GroundColor: {r: 0.26110786, g: 0.32110786, b: 0.26055393, a: 1}
+    - _HorizonColor: {r: 0.7366764, g: 0.8783382, b: 0.98, a: 1}
+    - _MidSkyColor: {r: 0.3566764, g: 0.6577843, b: 0.94, a: 1}
+    - _MoonColor: {r: 0.8, g: 0.9, b: 1, a: 1}
+    - _MoonDir: {r: 0.23473576, g: -0.8660254, b: -0.4414738, a: 0}
+    - _SunColor: {r: 1, g: 0.96055394, b: 0.82221574, a: 1}
+    - _SunDir: {r: -0.23473576, g: 0.8660254, b: 0.4414738, a: 0}
+    - _SunsetGlowColor: {r: 1, g: 0.8833236, b: 0.68553936, a: 1}
+    - _ZenithColor: {r: 0.1383382, g: 0.43667638, b: 0.8388921, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
